@@ -1,0 +1,17 @@
+{
+  "name": "resume-pdf-service",
+  "version": "1.0.0",
+  "description": "PDF generation microservice for AI Resume Tailoring Agent",
+  "main": "pdf_service.js",
+  "scripts": {
+    "start": "node pdf_service.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "puppeteer": "^22.10.0",
+    "marked": "^12.0.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
